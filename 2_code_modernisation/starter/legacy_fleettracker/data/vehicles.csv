@@ -1,0 +1,19 @@
+id,make,model,year,vehicle_class,location,mileage_km,assigned_driver
+VH-0042,Volkswagen,Transporter T6.1,2021,commercial,Hamburg Depot,84210,J. Brandt
+VH-0017,Volkswagen,Crafter,2019,commercial,Munich North Logistics Hub - Gate 14,156430,S. Vogel
+VH-0103,Volkswagen,Caddy Cargo,2022,commercial,Berlin Tempelhof,41120,M. Krueger
+VH-0058,Volkswagen,ID. Buzz Cargo,2024,ev,Stuttgart Sued,18760,A. Lehmann
+VH-0009,Volkswagen,Passat Variant,2018,passenger,Wolfsburg Yard,224980,
+VH-0071,Volkswagen,Golf,2020,passenger,Frankfurt Service Centre,97540,T. Roth
+VH-0126,Volkswagen,Crafter,2020,commercial,Wolfsburg Central Distribution Centre - Dock 3,142200,K. Hofmann
+VH-0064,Volkswagen,Tiguan,2021,passenger,Duesseldorf,63310,L. Fischer
+VH-0033,Volkswagen,Transporter T6.1,2019,commercial,Leipzig Service Centre,131870,P. Neumann
+VH-0081,Volkswagen,Arteon,2022,passenger,Koeln Innenstadt,38420,C. Wagner
+VH-0029,Volkswagen,Caddy Cargo,2018,commercial,Bremen Hafen,178650,R. Schulz
+VH-0140,Volkswagen,ID. Buzz Cargo,2025,ev,Nuernberg Ost,9120,E. Becker
+VH-0096,Volkswagen,Crafter,2021,commercial,Dresden,72440,N. Hartmann
+VH-0050,Volkswagen,Golf,2017,passenger,Wolfsburg Yard,241300,
+VH-0112,Volkswagen,Transporter T6.1,2023,commercial,Hannover Messe - Hall 9,27540,F. Lorenz
+VH-0023,Volkswagen,Passat Variant,2020,passenger,Dortmund,119870,I. Keller
+VH-0135,Volkswagen,Tiguan,2023,passenger,Muenchen Service Centre,22890,D. Sommer
+VH-0077,Volkswagen,Caddy Cargo,2021,commercial,Essen,55630,H. Winter
